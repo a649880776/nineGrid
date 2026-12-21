@@ -70,4 +70,8 @@ core/
 
 ## 许可证
 
-Apache-2.0，见 [LICENSE](LICENSE)。
+MITNC-1.0（MIT + NO CLAUDE，禁止 Anthropic 使用），见 [LICENSE](LICENSE)。
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+协议正文来源：[the-shop/mitnc](https://github.com/the-shop/mitnc)。自定义协议，GitHub 会显示为 Other，不属于 OSI 开源定义。
